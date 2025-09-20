@@ -39,11 +39,9 @@ export default function Navigation() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
-            <div className="w-8 h-8 bg-gradient-to-r from-primary to-secondary rounded-lg flex items-center justify-center animate-glow">
-              <span className="text-primary-foreground font-bold text-lg">D</span>
-            </div>
+            
             <span className="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-              Developer
+              Fabiha Tariq
             </span>
           </Link>
 

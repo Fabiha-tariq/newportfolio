@@ -3,6 +3,7 @@ import { Mail, Phone, MapPin, Clock, Github, Linkedin, Twitter, Instagram, Messa
 import Link from "next/link"
 import ContactForm from "@/components/contact-form"
 import { portfolioData } from "@/lib/portfolio-data"
+import { relative } from "path"
 
 export default function ContactPage() {
   const { personal } = portfolioData
@@ -56,12 +57,6 @@ export default function ContactPage() {
       color: "hover:text-blue-400",
     },
     {
-      icon: Twitter,
-      name: "Twitter",
-      href: personal.social.twitter,
-      color: "hover:text-sky-400",
-    },
-    {
       icon: Instagram,
       name: "Instagram",
       href: personal.social.instagram,
@@ -85,7 +80,7 @@ export default function ContactPage() {
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-3 gap-12">
+          <div className="grid lg:grid-cols-3 gap-12 relative" >
             {/* Contact Information */}
             <div className="lg:col-span-1 space-y-8">
               {/* Contact Methods */}
@@ -161,31 +156,12 @@ export default function ContactPage() {
             </div>
 
             {/* Contact Form */}
-            <div className="lg:col-span-2">
+            <div className="lg:col-span-2 sticky top-0 left-0 h-100">
               <ContactForm />
             </div>
           </div>
 
-          {/* Map Section */}
-          <div className="mt-16">
-            <Card className="overflow-hidden hover:border-accent/50 transition-all duration-300">
-              <CardHeader>
-                <CardTitle className="text-2xl text-accent">Location</CardTitle>
-                <p className="text-muted-foreground">Based in {personal.location}</p>
-              </CardHeader>
-              <CardContent className="p-0">
-                <div className="w-full h-64 bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center">
-                  <div className="text-center">
-                    <MapPin className="w-12 h-12 mx-auto mb-4 text-accent" />
-                    <p className="text-muted-foreground">Interactive map would be embedded here</p>
-                    <p className="text-sm text-muted-foreground mt-2">
-                      Google Maps integration available in production
-                    </p>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-          </div>
+          
 
           {/* FAQ Section */}
           <div className="mt-16">

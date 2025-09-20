@@ -5,7 +5,8 @@ import { Download, MapPin, Mail, Phone, Globe, Github, Linkedin, Twitter, Instag
 import Link from "next/link"
 import TimelineItem from "@/components/timeline-item"
 import { portfolioData } from "@/lib/portfolio-data"
-
+import Image from "next/image"
+import img from "@/public/1752132187477.jpeg"
 const { personal } = portfolioData
 
 export const metadata: Metadata = {
@@ -14,7 +15,6 @@ export const metadata: Metadata = {
   openGraph: {
     title: `About ${personal.name}`,
     description: `Learn more about ${personal.name}, ${personal.title}. ${personal.bio}`,
-    url: `${personal.website}/about`,
   },
   twitter: {
     title: `About ${personal.name}`,
@@ -45,13 +45,9 @@ export default function AboutPage() {
               <Card className="overflow-hidden hover:border-accent/50 transition-all duration-300">
                 <CardContent className="p-0">
                   <div className="relative">
-                    <div className="w-full h-80 bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center">
-                      <div className="w-32 h-32 rounded-full bg-gradient-to-r from-primary to-secondary p-1">
-                        <div className="w-full h-full rounded-full bg-card flex items-center justify-center">
-                          <span className="text-4xl font-bold text-primary">JD</span>
-                        </div>
+                    <div className="w-full bg-gradient-to-br from-primary/20 to-secondary/20">
+                      <Image src={img} alt="ipmg"/>
                       </div>
-                    </div>
                   </div>
                   <div className="p-6">
                     <h2 className="text-2xl font-bold mb-2">{personal.name}</h2>
@@ -70,10 +66,7 @@ export default function AboutPage() {
                         <Phone className="w-4 h-4 text-accent" />
                         {personal.phone}
                       </div>
-                      <div className="flex items-center gap-3 text-sm text-muted-foreground">
-                        <Globe className="w-4 h-4 text-accent" />
-                        {personal.website}
-                      </div>
+                      
                     </div>
 
                     <div className="flex justify-center gap-4 mb-6">
@@ -92,14 +85,6 @@ export default function AboutPage() {
                         rel="noopener noreferrer"
                       >
                         <Linkedin className="w-5 h-5" />
-                      </Link>
-                      <Link
-                        href={personal.social.twitter}
-                        className="p-2 rounded-full border border-border hover:border-accent hover:bg-accent/10 transition-all duration-300"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        <Twitter className="w-5 h-5" />
                       </Link>
                       <Link
                         href={personal.social.instagram}

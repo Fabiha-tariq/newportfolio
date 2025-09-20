@@ -42,7 +42,7 @@ export default function HeroSection() {
           <div className="mb-8">
             <div className="w-32 h-32 mx-auto rounded-full bg-gradient-to-r from-primary to-secondary p-1 animate-glow">
               <div className="w-full h-full rounded-full bg-card flex items-center justify-center">
-                <span className="text-4xl font-bold text-primary">JD</span>
+                <span className="text-4xl font-bold text-primary">FT</span>
               </div>
             </div>
           </div>
@@ -60,7 +60,7 @@ export default function HeroSection() {
             <TypingEffect
               texts={[
                 "Full Stack Developer",
-                "React Specialist",
+                "WordPress Specialist",
                 "Backend Engineer",
                 "Cloud Architect",
                 "Tech Enthusiast",

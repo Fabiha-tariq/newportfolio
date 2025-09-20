@@ -13,7 +13,6 @@ import { Suspense } from "react"
 const { personal } = portfolioData
 
 export const metadata: Metadata = {
-  metadataBase: new URL(personal.website),
   title: {
     default: `${personal.name} - ${personal.title}`,
     template: `%s | ${personal.name}`,
@@ -22,7 +21,6 @@ export const metadata: Metadata = {
   keywords: [
     "web developer",
     "full stack developer",
-    "react developer",
     "nextjs developer",
     "javascript developer",
     "typescript developer",
@@ -32,7 +30,6 @@ export const metadata: Metadata = {
     "portfolio",
     personal.name.toLowerCase().replace(" ", "-"),
   ],
-  authors: [{ name: personal.name, url: personal.website }],
   creator: personal.name,
   publisher: personal.name,
   formatDetection: {
@@ -43,7 +40,6 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: personal.website,
     title: `${personal.name} - ${personal.title}`,
     description: personal.bio,
     siteName: `${personal.name} Portfolio`,
@@ -60,7 +56,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${personal.name} - ${personal.title}`,
     description: personal.bio,
-    creator: "@johndeveloper",
+    creator: "@fabihatariq",
     images: ["/og-image.png"],
   },
   robots: {

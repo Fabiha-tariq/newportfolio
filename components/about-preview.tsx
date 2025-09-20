@@ -8,7 +8,7 @@ export default function AboutPreview() {
   const highlights = [
     {
       icon: Code,
-      title: "5+ Years Experience",
+      title: "3+ Years Experience",
       description: "Building modern web applications",
     },
     {

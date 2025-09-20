@@ -16,8 +16,6 @@ interface Project {
   description: string
   image: string
   technologies: string[]
-  liveUrl: string
-  githubUrl: string
   featured: boolean
 }
 
@@ -67,21 +65,7 @@ export default function ProjectModal({ project, children }: ProjectModalProps) {
             </div>
           </div>
 
-          {/* Project Links */}
-          <div className="flex gap-4 pt-4">
-            <Button asChild className="flex-1">
-              <Link href={project.liveUrl} target="_blank" rel="noopener noreferrer">
-                <ExternalLink className="w-4 h-4 mr-2" />
-                View Live Demo
-              </Link>
-            </Button>
-            <Button variant="outline" asChild className="flex-1 bg-transparent">
-              <Link href={project.githubUrl} target="_blank" rel="noopener noreferrer">
-                <Github className="w-4 h-4 mr-2" />
-                View Source Code
-              </Link>
-            </Button>
-          </div>
+         
         </div>
       </DialogContent>
     </Dialog>

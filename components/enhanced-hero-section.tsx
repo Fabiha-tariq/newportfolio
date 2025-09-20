@@ -46,14 +46,14 @@ export default function EnhancedHeroSection() {
         </TiltCard>
       </div>
 
-      <div className="container mx-auto px-4 text-center relative z-10">
+      <div className="container mx-auto px-4 py-8 text-center relative z-10">
         <div className="max-w-4xl mx-auto">
           {/* Enhanced profile image with 3D effects */}
           <div className="mb-8" data-animate="scale">
             <TiltCard intensity={15}>
               <div className="w-32 h-32 mx-auto rounded-full bg-gradient-to-r from-primary to-secondary p-1 animate-pulse-glow">
                 <div className="w-full h-full rounded-full bg-card flex items-center justify-center">
-                  <span className="text-4xl font-bold text-primary text-shimmer">JD</span>
+                  <span className="text-4xl font-bold text-primary text-shimmer">FT</span>
                 </div>
               </div>
             </TiltCard>
